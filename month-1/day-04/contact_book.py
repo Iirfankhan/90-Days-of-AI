@@ -12,17 +12,20 @@ while True:
         print("Good bye")
         break
     elif choice == '1':
-        name = input("Enter contact Name ")
+        name = input("Enter contact Name ").strip().title()
         number = input("Enter contact Number ")
-        contacts[name] = number
+        if not name:
+            print("Name cannot be empty")
+        else:
+            contacts[name] = number
     elif choice == '2':
-        name =  input("Enter contact name for search: ")
+        name =  input("Enter contact name for search: ").strip().title()    
         if name in contacts:
             print(f"{name}: {contacts[name]}")
         else: 
             print("Contact not found")
     elif choice == '3':
-        name = input("Enter the contact name to delete: ")
+        name = input("Enter the contact name to delete: ").strip().title()
         if name in contacts:
             del contacts[name]
             print(f"Contact {name} deleted. ")
@@ -33,7 +36,7 @@ while True:
             print("No contacts found.")
         else:
             print("Contacts List:")
-            for name, number in contacts.items():
-                print(f"{name}: {number}")
+            for name in sorted(contacts):
+                print(f"{name}: {contacts[name]}")
     else:
-        print("Not built yet")
+        print("Invalid option")
