@@ -67,4 +67,6 @@ LinkedIn updates are shared at major milestones.
 | Day | Topic | Status | Link |
 | --- | --- | --- | --- |
 | 1 | Setup and first program | Done | [Code](month-1/day-01) |
-| 2 | Variables, types and operators | In progress | [Code](month-1/day-02) |
+| 2 | Variables, types and operators | Done | [Code](month-1/day-02) |
+| 3 | Conditions and loops | Done | [Code](month-1/day-03) |
+| 4 | Lists, tuples, sets and dictionaries | Done | [Code](month-1/day-04) |
