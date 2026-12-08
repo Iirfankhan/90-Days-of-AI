@@ -70,3 +70,5 @@ LinkedIn updates are shared at major milestones.
 | 2 | Variables, types and operators | Done | [Code](month-1/day-02) |
 | 3 | Conditions and loops | Done | [Code](month-1/day-03) |
 | 4 | Lists, tuples, sets and dictionaries | Done | [Code](month-1/day-04) |
+| 5 | Functions, scope and modules | In progress | [Code](month-1/day-05) |
+| 6 | Files, CSV, JSON and errors | In progress | [Code](month-1/day-06) |
