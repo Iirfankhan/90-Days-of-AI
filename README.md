@@ -72,3 +72,4 @@ LinkedIn updates are shared at major milestones.
 | 4 | Lists, tuples, sets and dictionaries | Done | [Code](month-1/day-04) |
 | 5 | Functions, scope and modules | In progress | [Code](month-1/day-05) |
 | 6 | Files, CSV, JSON and errors | In progress | [Code](month-1/day-06) |
+| 7 | Classes and objects | In progress | [Code](month-1/day-07) |
