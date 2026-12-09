@@ -1,3 +1,4 @@
+"""Expense tracker: stores expenses in a CSV file so they survive between runs."""
 import csv
 import os
 
