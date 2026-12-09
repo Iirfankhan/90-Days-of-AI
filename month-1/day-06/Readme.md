@@ -1,6 +1,7 @@
 # Day 6: Files, CSV, JSON and errors
 
 - Practiced reading and writing text, CSV and JSON files in concepts.ipynb.
-- Learned how try and except handle errors such as ValueError and FileNotFoundError.
-- Status: the notebook code was provided as a reference. The expense tracker is still to do, and I will re-type the examples myself.
+- Built expense_tracker.py, which saves expenses to a CSV file and reloads them on the next run.
+- Added try/except ValueError to the grade calculator and guessing game so bad input no longer crashes them.
+- Status: the tracker code was provided as a reference. I will re-type it myself and update this note.
 - Learned: with open(...) closes the file automatically, and "w" overwrites a file.
