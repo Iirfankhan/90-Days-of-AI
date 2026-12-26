@@ -5,4 +5,4 @@
 - Calculated revenue by product, city, month and customer with groupby.
 - Built a pivot table of revenue by city and month and reordered the months chronologically (Jan, Feb, Mar).
 - Mistake: Months in the pivot table appeared alphabetically (Feb, Jan, Mar) instead of chronologically, and I had to explicitly reorder the columns.
-- Learned: The join type decides which rows survive, and groupby plus an aggregation answers "how much per ..." questions.
+- Learned: The join type decides which rows survive.
